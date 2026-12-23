@@ -251,7 +251,7 @@ function HomePage() {
                   />
                   <div className="p-6">
                     <h3 className="mb-3 text-2xl font-semibold text-white">
-                      {"href" in project ? (
+                      {project.href ? (
                         <a
                           href={project.href}
                           target="_blank"
