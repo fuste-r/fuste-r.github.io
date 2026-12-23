@@ -3,6 +3,7 @@ import avatar from "@/assets/avatar.webp";
 import scalarDiagram from "@/assets/scalar_diagram.png";
 import enthusiastPreview from "@/assets/3d-enthusiast-preview.png";
 import asteroidsPreview from "@/assets/Screenshot_20260910_165314.png";
+import rcadPreview from "@/assets/rcad-preview.png";
 import ConstellationField from "@/components/ui/constellation-field";
 
 function NotFoundPage() {
@@ -238,6 +239,7 @@ function HomePage() {
                   colors: "linear-gradient(135deg, rgba(34,197,94,0.7), rgba(56,189,248,0.2))",
                   tags: ["Python", "PySide6", "build123d"],
                   href: "https://github.com/fuste-r/rcad",
+                  image: rcadPreview,
                 },
               ].map((project) => (
                 <article key={project.title} className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm">
