@@ -232,11 +232,12 @@ function HomePage() {
                   image: enthusiastPreview,
                 },
                 {
-                  title: "lorem Ipsum",
+                  title: "rCad",
                   description:
-                    "placeholder.",
+                    "A parametric 3D CAD app for Linux with constrained sketches, extrude, revolve, fillet and feature history, plus STEP, STL and 3MF export.",
                   colors: "linear-gradient(135deg, rgba(34,197,94,0.7), rgba(56,189,248,0.2))",
-                  tags: ["Next.js", "Auth", "API"],
+                  tags: ["Python", "PySide6", "build123d"],
+                  href: "https://github.com/fuste-r/rcad",
                 },
               ].map((project) => (
                 <article key={project.title} className="overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-sm">
