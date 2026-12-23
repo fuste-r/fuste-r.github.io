@@ -246,7 +246,7 @@ function HomePage() {
                   <div
                     className="h-44 bg-cover bg-center"
                     style={
-                      "image" in project
+                      project.image
                         ? { backgroundImage: `url(${project.image})` }
                         : { background: project.colors }
                     }
