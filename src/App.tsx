@@ -117,7 +117,10 @@ function HomePage() {
                       Currently
                     </div>
                     <div className="flex items-center justify-between gap-3">
-                      <strong className="text-lg font-semibold text-white">Part-Time Student</strong>
+                      <div>
+                        <strong className="block text-lg font-semibold text-white">Pursuing a Bachelor’s</strong>
+                        <span className="mt-0.5 block text-xs text-white/60">A.S. in Computer Science, completed</span>
+                      </div>
                       <span className="rounded-full border border-emerald-400/30 bg-emerald-500/10 px-2 py-1 text-xs font-medium text-emerald-300">
                         Available
                       </span>
